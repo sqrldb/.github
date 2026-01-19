@@ -2,7 +2,9 @@
   <img src="https://raw.githubusercontent.com/sqrldb/.github/main/profile/logo.svg" alt="SquirrelDB" width="400" />
 </p>
 
-<h3 align="center">Real-time Document Database</h3>
+> SquirellDB.com is underconstruction should be ready soon.
+
+<h3 align="center">Real-time Data with SquirellDB</h3>
 
 <p align="center">
   Query your data with JavaScript. Subscribe to changes in real-time.<br/>
