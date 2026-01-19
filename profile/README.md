@@ -48,12 +48,12 @@ Official client libraries for every major language:
 
 | Language | Package | Install |
 |----------|---------|---------|
-| TypeScript/JS | [@sqrldb/sdk](https://github.com/sqrldb/sdk-typescript) | `bun add @sqrldb/sdk` |
-| Python | [squirreldb](https://github.com/sqrldb/sdk-python) | `pip install squirreldb` |
-| Rust | [squirreldb](https://github.com/sqrldb/sdk-rust) | `cargo add squirreldb` |
+| TypeScript/JS | [sdk-typescript](https://github.com/sqrldb/sdk-typescript) | `bun add @sqrldb/sdk` |
+| Python | [sdk-python](https://github.com/sqrldb/sdk-python) | `pip install squirreldb` |
+| Rust | [sdk-rust](https://github.com/sqrldb/sdk-rust) | `cargo add squirreldb` |
 | Go | [sdk-go](https://github.com/sqrldb/sdk-go) | `go get github.com/sqrldb/sdk-go` |
-| Ruby | [squirreldb](https://github.com/sqrldb/sdk-ruby) | `gem install squirreldb` |
-| Elixir | [squirreldb](https://github.com/sqrldb/sdk-elixir) | `{:squirreldb, "~> 0.0.1"}` |
+| Ruby | [sdk-ruby](https://github.com/sqrldb/sdk-ruby) | `gem install squirreldb` |
+| Elixir | [sdk-elixir](https://github.com/sqrldb/sdk-elixir) | `{:squirreldb, "~> 0.0.1"}` |
 | C | [sdk-c](https://github.com/sqrldb/sdk-c) | [Releases](https://github.com/sqrldb/sdk-c/releases) |
 
 ## Features
