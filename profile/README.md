@@ -13,8 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/sqrldb/squirreldb">Documentation</a> •
-  <a href="https://github.com/sqrldb/squirreldb/releases">Releases</a> •
-  <a href="https://discord.gg/sqrldb">Discord</a>
+  <a href="https://github.com/sqrldb/squirreldb/releases">Releases</a>
 </p>
 
 ---
