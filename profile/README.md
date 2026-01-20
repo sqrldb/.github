@@ -2,9 +2,9 @@
   <img src="https://raw.githubusercontent.com/sqrldb/.github/main/profile/logo.svg" alt="SquirrelDB" width="400" />
 </p>
 
-> SquirellDB.com is underconstruction should be ready soon.
+> SquirrelDB.com is underconstruction should be ready soon.
 
-<h3 align="center">Real-time Data with SquirellDB</h3>
+<h3 align="center">Real-time Data with SquirrelDB</h3>
 
 <p align="center">
   Query your data with JavaScript. Subscribe to changes in real-time.<br/>
