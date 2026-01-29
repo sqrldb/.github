@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/sqrldb/.github/main/profile/logo.svg" alt="SquirrelDB" width="400" />
 </p>
 
-> SquirrelDB.com is underconstruction should be ready soon.
-
 <h3 align="center">Real-time Data with SquirrelDB</h3>
 
 <p align="center">
@@ -12,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://squirreldb.com">Squirreldb.com</a> •
   <a href="https://github.com/sqrldb/squirreldb">Documentation</a> •
   <a href="https://github.com/sqrldb/squirreldb/releases">Releases</a>
 </p>
